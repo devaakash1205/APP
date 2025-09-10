@@ -21,7 +21,6 @@ import {
   CardContent,
 } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Badge } from '@/components/ui/badge';
 
 const dashboardCards = [
   {
@@ -131,13 +130,13 @@ export default function DashboardPage() {
         </div>
       </Card>
 
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+      <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
         {dashboardCards.map((item) => (
           <Link href={item.href} key={item.label}>
             <Card className="hover:bg-accent/50 hover:shadow-md transition-all h-full">
-              <CardContent className="p-4 flex flex-col items-center justify-center text-center gap-2 aspect-square">
-                <item.icon className="w-8 h-8 md:w-10 md:h-10 text-primary" />
-                <p className="font-semibold text-sm sm:text-base">{item.label}</p>
+              <CardContent className="p-2 sm:p-4 flex flex-col items-center justify-center text-center gap-2 aspect-square">
+                <item.icon className="w-6 h-6 sm:w-8 sm:h-8 text-primary" />
+                <p className="font-semibold text-xs sm:text-sm">{item.label}</p>
               </CardContent>
             </Card>
           </Link>
