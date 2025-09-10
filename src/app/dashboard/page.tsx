@@ -131,13 +131,13 @@ export default function DashboardPage() {
         </div>
       </Card>
 
-      <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
         {dashboardCards.map((item) => (
           <Link href={item.href} key={item.label}>
-            <Card className="hover:bg-accent/50 hover:shadow-md transition-all">
+            <Card className="hover:bg-accent/50 hover:shadow-md transition-all h-full">
               <CardContent className="p-4 flex flex-col items-center justify-center text-center gap-2 aspect-square">
-                <item.icon className="w-10 h-10 text-primary" />
-                <p className="font-semibold text-sm">{item.label}</p>
+                <item.icon className="w-8 h-8 md:w-10 md:h-10 text-primary" />
+                <p className="font-semibold text-sm sm:text-base">{item.label}</p>
               </CardContent>
             </Card>
           </Link>
