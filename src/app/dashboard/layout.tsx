@@ -20,13 +20,13 @@ export default function DashboardLayout({
       disableTransitionOnChange
     >
       <SidebarProvider>
-        <Sidebar>
+        <Sidebar className="hidden md:block">
           <AppSidebar />
         </Sidebar>
         <SidebarInset className="bg-background">
-          <div className="flex flex-col h-screen">
-            <AppHeader />
-            <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
+          <div className="flex flex-col min-h-screen">
+            <AppHeader /> {/* can add a toggle button here for mobile sidebar */}
+            <main className="flex-1 overflow-y-auto p-4 md:pl-64 md:p-6 lg:p-8">
               {children}
             </main>
           </div>
